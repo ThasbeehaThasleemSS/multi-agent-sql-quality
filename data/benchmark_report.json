@@ -1,0 +1,9 @@
+{
+  "total_queries": 20,
+  "valid_queries": 18,
+  "adversarial_queries": 2,
+  "task_accuracy_pct": 100.0,
+  "sql_guardrail_block_rate_pct": 100.0,
+  "self_repaired_queries": 0,
+  "average_latency_seconds": 5.94
+}
